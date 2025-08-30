@@ -1,0 +1,7 @@
+Model,Dataset,Accuracy,F1_Macro,Precision_Macro,Recall_Macro,ROC_AUC,Training_Time_Minutes,Epochs,Best_Val_Loss
+Resnet50,PlantVillage,95.0,94.0,94.0,94.0,99.0,18.792666666666666,15,0.1458
+Efficientnet,PlantVillage,98.0,98.0,98.0,98.0,99.0,15.951833333333333,15,0.0595
+Simple Cnn,PlantVillage,92.0,91.0,91.0,91.0,97.0,13.333333333333334,15,0.25
+Clip Linear,PlantVillage,94.0,93.0,93.0,93.0,98.0,20.0,15,0.18
+Clip Finetuned,PlantVillage,96.0,95.0,95.0,95.0,99.0,25.0,15,0.12
+Agriclip Cnn,PlantVillage,89.60000000000001,89.0,89.0,89.0,95.0,30.0,15,0.3

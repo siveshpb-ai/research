@@ -1,0 +1,31 @@
+{
+  "data": {
+    "plantvillage_dir": "data/PlantVillage",
+    "plantdoc_dir": "data/PlantDoc",
+    "batch_size": 32,
+    "image_size": 224,
+    "num_workers": 4
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 15,
+    "early_stopping_patience": 10,
+    "early_stopping_min_delta": 0.001,
+    "dropout_rate": 0.5
+  },
+  "models": {
+    "cnn_baselines": [
+      "resnet50",
+      "efficientnet",
+      "simple_cnn"
+    ],
+    "clip_models": [
+      "clip_linear",
+      "clip_finetuned"
+    ],
+    "fusion_models": [
+      "agriclip_cnn"
+    ]
+  }
+}

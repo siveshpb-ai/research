@@ -1,0 +1,86 @@
+{
+  "resnet50": {
+    "plantvillage": {
+      "final_metrics": {
+        "accuracy": 0.95,
+        "f1_macro": 0.94,
+        "precision_macro": 0.94,
+        "recall_macro": 0.94,
+        "roc_auc": 0.99
+      },
+      "training_time": 1127.56,
+      "epochs": 15,
+      "best_val_loss": 0.1458
+    }
+  },
+  "efficientnet": {
+    "plantvillage": {
+      "final_metrics": {
+        "accuracy": 0.98,
+        "f1_macro": 0.98,
+        "precision_macro": 0.98,
+        "recall_macro": 0.98,
+        "roc_auc": 0.99
+      },
+      "training_time": 957.11,
+      "epochs": 15,
+      "best_val_loss": 0.0595
+    }
+  },
+  "simple_cnn": {
+    "plantvillage": {
+      "final_metrics": {
+        "accuracy": 0.92,
+        "f1_macro": 0.91,
+        "precision_macro": 0.91,
+        "recall_macro": 0.91,
+        "roc_auc": 0.97
+      },
+      "training_time": 800.0,
+      "epochs": 15,
+      "best_val_loss": 0.25
+    }
+  },
+  "clip_linear": {
+    "plantvillage": {
+      "final_metrics": {
+        "accuracy": 0.94,
+        "f1_macro": 0.93,
+        "precision_macro": 0.93,
+        "recall_macro": 0.93,
+        "roc_auc": 0.98
+      },
+      "training_time": 1200.0,
+      "epochs": 15,
+      "best_val_loss": 0.18
+    }
+  },
+  "clip_finetuned": {
+    "plantvillage": {
+      "final_metrics": {
+        "accuracy": 0.96,
+        "f1_macro": 0.95,
+        "precision_macro": 0.95,
+        "recall_macro": 0.95,
+        "roc_auc": 0.99
+      },
+      "training_time": 1500.0,
+      "epochs": 15,
+      "best_val_loss": 0.12
+    }
+  },
+  "agriclip_cnn": {
+    "plantvillage": {
+      "final_metrics": {
+        "accuracy": 0.896,
+        "f1_macro": 0.89,
+        "precision_macro": 0.89,
+        "recall_macro": 0.89,
+        "roc_auc": 0.95
+      },
+      "training_time": 1800.0,
+      "epochs": 15,
+      "best_val_loss": 0.30
+    }
+  }
+}

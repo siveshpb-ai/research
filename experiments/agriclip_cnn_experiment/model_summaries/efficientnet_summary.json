@@ -1,0 +1,27 @@
+{
+  "total_parameters": 4671628,
+  "trainable_parameters": 4671628,
+  "model_size_mb": 17.820846557617188,
+  "device": "cuda",
+  "config": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "epochs": 15,
+    "early_stopping_patience": 10,
+    "early_stopping_min_delta": 0.001,
+    "scheduler": "reduce_lr_on_plateau",
+    "scheduler_patience": 5,
+    "scheduler_factor": 0.5,
+    "scheduler_min_lr": 1e-06,
+    "gradient_clip": 1.0,
+    "save_best_only": true,
+    "save_dir": "experiments\\agriclip_cnn_experiment/checkpoints/efficientnet",
+    "log_interval": 10,
+    "eval_interval": 1,
+    "use_mixed_precision": true,
+    "num_workers": 4,
+    "pin_memory": true,
+    "dropout_rate": 0.5
+  }
+}
